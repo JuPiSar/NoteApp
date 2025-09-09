@@ -1,0 +1,41 @@
+# Node
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build
+build/
+dist/
+
+# dotenv environment variables
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Vite
+.vite/
+
+# VSCode
+.vscode/
+
+# Misc
+*.local
+*.cache
+
+# FrontEnd
+FrontEnd/node_modules/
+FrontEnd/dist/
+
+# Backend
+backend/node_modules/
+backend/dist/
+backend/.env/
+backend/.env.*/
